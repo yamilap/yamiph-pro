@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Evento | YAMIPH</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+/>
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">
+
+<img src="img/logo.png">
+
+</div>
+
+<nav>
+
+<a href="index.html">Inicio</a>
+
+</nav>
+
+</header>
+
+<section class="eventos">
+
+<h2 id="tituloEvento">
+EVENTO
+</h2>
+<div class="contador">
+	<div class="carrito">
+
+<h3>
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+Carrito
+
+</h3>
+
+<div id="listaCarrito">
+
+<p class="vacio">
+No hay fotos seleccionadas
+</p>
+
+</div>
+
+<button
+class="comprar-btn"
+id="comprarBtn"
+>
+
+COMPRAR FOTOS
+
+</button>
+
+</div>
+
+<i class="fa-solid fa-camera"></i>
+
+Seleccionadas:
+<span id="contador">0</span>
+
+</div>
+
+<div class="galeria" id="galeria">
+
+</div>
+
+</section>
+<!-- MODAL FOTO -->
+
+<div class="modal" id="modal">
+
+<span class="cerrar" id="cerrarModal">
+
+&times;
+
+</span>
+
+<img
+id="imagenModal"
+class="imagen-modal"
+>
+
+</div>
+
+<script src="js/evento.js"></script>
+
+</body>
+</html>
